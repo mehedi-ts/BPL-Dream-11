@@ -1,0 +1,189 @@
+[
+    {
+        "id": 1,
+        "name": "Shakib Al Hasan",
+        "image": "https://i.ibb.co.com/JRMtPkyt/1696748634550-Shakib-Al-Hasan.jpg",
+        "rating": 9.8,
+        "battingHand": "Left-handed",
+        "bowlingHand": "Left-arm orthodox",
+        "role": "All-rounder",
+        "price": 10.5,
+        "country": "Bangladesh"
+    },
+    {
+        "id": 2,
+        "name": "Tamim Iqbal",
+        "image": "https://i.ibb.co.com/C5yWjxdn/unnamed.jpg",
+        "rating": 9.2,
+        "battingHand": "Left-handed",
+        "bowlingHand": "None",
+        "role": "Batsman",
+        "price": 9.0,
+        "country": "Bangladesh"
+    },
+    {
+        "id": 3,
+        "name": "Jos Buttler",
+        "image": "https://i.ibb.co.com/WNn1nVYj/Jos-Buttler.jpg",
+        "rating": 9.7,
+        "battingHand": "Right-handed",
+        "bowlingHand": "None",
+        "role": "Wicketkeeper",
+        "price": 10.2,
+        "country": "England"
+    },
+    {
+        "id": 4,
+        "name": "Virat Kohli",
+        "image": "https://i.ibb.co.com/7dM2bSZN/Virat-Kohli.webp",
+        "rating": 9.9,
+        "battingHand": "Right-handed",
+        "bowlingHand": "Right-arm medium",
+        "role": "Batsman",
+        "price": 10.8,
+        "country": "India"
+    },
+    {
+        "id": 5,
+        "name": "Babar Azam",
+        "image": "https://i.ibb.co.com/s9qW1v9g/Babar-Azam.png",
+        "rating": 9.6,
+        "battingHand": "Right-handed",
+        "bowlingHand": "Right-arm off-spin",
+        "role": "Batsman",
+        "price": 10.1,
+        "country": "Pakistan"
+    },
+    {
+        "id": 6,
+        "name": "Ben Stokes",
+        "image": "https://i.ibb.co.com/0pqfrrPK/Ben-Stokes.png",
+        "rating": 9.5,
+        "battingHand": "Left-handed",
+        "bowlingHand": "Right-arm fast-medium",
+        "role": "All-rounder",
+        "price": 10.3,
+        "country": "England"
+    },
+    {
+        "id": 7,
+        "name": "David Warner",
+        "image": "https://i.ibb.co.com/n96HHFz/David-Warner.webp",
+        "rating": 9.4,
+        "battingHand": "Left-handed",
+        "bowlingHand": "None",
+        "role": "Batsman",
+        "price": 9.7,
+        "country": "Australia"
+    },
+    {
+        "id": 8,
+        "name": "Rashid Khan",
+        "image": "https://i.ibb.co.com/27T6kVJ8/Rashid-Khan.jpg",
+        "rating": 9.8,
+        "battingHand": "Right-handed",
+        "bowlingHand": "Right-arm leg-spin",
+        "role": "Bowler",
+        "price": 10.4,
+        "country": "Afghanistan"
+    },
+    {
+        "id": 9,
+        "name": "Kane Williamson",
+        "image": "https://i.ibb.co.com/bgP8r4qH/Kane-Williamson.webp",
+        "rating": 9.3,
+        "battingHand": "Right-handed",
+        "bowlingHand": "Right-arm off-spin",
+        "role": "Batsman",
+        "price": 9.6,
+        "country": "New Zealand"
+    },
+    {
+        "id": 10,
+        "name": "Mustafizur Rahman",
+        "image": "https://i.ibb.co.com/84c6zQDF/Mustafizur-Rahman.webp",
+        "rating": 9.1,
+        "battingHand": "Left-handed",
+        "bowlingHand": "Left-arm fast",
+        "role": "Bowler",
+        "price": 8.5,
+        "country": "Bangladesh"
+    },
+    {
+        "id": 11,
+        "name": "Andre Russell",
+        "image": "https://i.ibb.co.com/3mnsq6fN/Andre-Russell.webp",
+        "rating": 9.7,
+        "battingHand": "Right-handed",
+        "bowlingHand": "Right-arm fast",
+        "role": "All-rounder",
+        "price": 10.6,
+        "country": "West Indies"
+    },
+    {
+        "id": 12,
+        "name": "Quinton de Kock",
+        "image": "https://i.ibb.co.com/qHxz8Pc/Quinton-de-Kock.webp",
+        "rating": 9.2,
+        "battingHand": "Left-handed",
+        "bowlingHand": "None",
+        "role": "Wicketkeeper",
+        "price": 9.4,
+        "country": "South Africa"
+    },
+    {
+        "id": 13,
+        "name": "Mahmudullah Riyad",
+        "image": "https://i.ibb.co.com/wFD65Yfc/Mahmudullah-Riyad.webp",
+        "rating": 8.8,
+        "battingHand": "Right-handed",
+        "bowlingHand": "Right-arm off-spin",
+        "role": "All-rounder",
+        "price": 8.6,
+        "country": "Bangladesh"
+    },
+    {
+        "id": 14,
+        "name": "AB de Villiers",
+        "image": "https://i.ibb.co.com/69zv7rw/AB-de-Villiers.webp",
+        "rating": 9.6,
+        "battingHand": "Right-handed",
+        "bowlingHand": "Right-arm medium",
+        "role": "Batsman",
+        "price": 10.0,
+        "country": "South Africa"
+    },
+    {
+        "id": 15,
+        "name": "Sunil Narine",
+        "image": "https://i.ibb.co.com/jkj7G5B6/Sunil-Narine.avif",
+        "rating": 9.3,
+        "battingHand": "Left-handed",
+        "bowlingHand": "Right-arm off-spin",
+        "role": "All-rounder",
+        "price": 9.8,
+        "country": "West Indies"
+    },
+    {
+        "id": 16,
+        "name": "Imran Tahir",
+        "image": "https://i.ibb.co.com/BHV8fY2N/Imran-Tahir.jpg",
+        "rating": 9.0,
+        "battingHand": "Right-handed",
+        "bowlingHand": "Right-arm leg-spin",
+        "role": "Bowler",
+        "price": 9.1,
+        "country": "South Africa"
+    },
+    {
+        "id": 17,
+        "name": "Chris Gayle",
+        "image": "https://i.ibb.co.com/4w0NCMj7/Chris-Gayle.webp",
+        "rating": 9.5,
+        "battingHand": "Left-handed",
+        "bowlingHand": "Right-arm off-spin",
+        "role": "Batsman",
+        "price": 10.2,
+        "country": "West Indies"
+    }
+]
