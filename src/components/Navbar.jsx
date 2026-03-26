@@ -2,7 +2,7 @@ import React from "react";
 import logoImg from "../assets/logo.png";
 import currency from "../assets/Currency.png";
 
-const Navbar = () => {
+const Navbar = ({ totaCoin }) => {
   return (
     <div className="flex items-center justify-between px-1 mt-10 ">
       <div className="logo">
@@ -22,7 +22,7 @@ const Navbar = () => {
         </ul>
         <div className="coin flex items-center gap-2 border-2 px-4 py-2 border-[#13131321] rounded-xl">
           <span className="text-[#131313] text-base font-semibold">
-            <span>0</span> Coin
+            <span>{totaCoin}</span> Coin
           </span>
           <img src={currency} alt="" />
         </div>
